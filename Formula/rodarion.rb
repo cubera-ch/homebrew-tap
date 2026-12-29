@@ -5,21 +5,21 @@
 class Rodarion < Formula
   desc "Push and pull Rodarion language resource data via the REST API."
   homepage "https://github.com/cubera-ch/rodarion-dist"
-  version "0.4.1"
+  version "0.5.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/cubera-ch/rodarion-dist/releases/download/v0.4.1/rodarion_0.4.1_darwin_amd64.tar.gz"
-      sha256 "41fd5e5f3580ba82cc9c8459afa2869b518239b6cc2b282b165766cf08d077a7"
+      url "https://github.com/cubera-ch/rodarion-dist/releases/download/v0.5.0/rodarion_0.5.0_darwin_amd64.tar.gz"
+      sha256 "e93b9dc2b827a2acfcc469997170fbdd4ada2d21fbe065d26bc4783fe280aa51"
 
       define_method(:install) do
         bin.install "rodarion"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/cubera-ch/rodarion-dist/releases/download/v0.4.1/rodarion_0.4.1_darwin_arm64.tar.gz"
-      sha256 "15515311a50203744776406cfc3b8b0aee48519df9f80296cf4d84b5c3b6642f"
+      url "https://github.com/cubera-ch/rodarion-dist/releases/download/v0.5.0/rodarion_0.5.0_darwin_arm64.tar.gz"
+      sha256 "a6190661bd9644031ebf1db3e955824b649686d90613a2aa1b95bf7a912321f0"
 
       define_method(:install) do
         bin.install "rodarion"
@@ -29,15 +29,15 @@ class Rodarion < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cubera-ch/rodarion-dist/releases/download/v0.4.1/rodarion_0.4.1_linux_amd64.tar.gz"
-      sha256 "9b2033018aa51cff647b420ae6757cba3fcca81d22a3c7e946d645b747b2794d"
+      url "https://github.com/cubera-ch/rodarion-dist/releases/download/v0.5.0/rodarion_0.5.0_linux_amd64.tar.gz"
+      sha256 "04d14fad94d77ff1fd01f2f35112b4e3c540a2c75376b3887340db140ba47185"
       define_method(:install) do
         bin.install "rodarion"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cubera-ch/rodarion-dist/releases/download/v0.4.1/rodarion_0.4.1_linux_arm64.tar.gz"
-      sha256 "e9c4ecbf154eaffd92c320e3c4570de7226720b969c46f0bdf42650569de9163"
+      url "https://github.com/cubera-ch/rodarion-dist/releases/download/v0.5.0/rodarion_0.5.0_linux_arm64.tar.gz"
+      sha256 "31f60e40b0a2eb08753d28e8cfa712a68c74c3b1fcf3222bccf06b39cb992878"
       define_method(:install) do
         bin.install "rodarion"
       end
